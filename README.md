@@ -53,7 +53,7 @@ Whenever the measured temperature exceeds the configured set point, the system a
 ---
 ## 🏗️ Block Diagram
 
-![ThermoSet Connect Block Diagram](thermoset_block_diagram.png)
+![ThermoSet Connect Block Diagram](./thermoset_block_diagram.png)
 
 ## 🏗️ System Architecture
 
